@@ -1,10 +1,13 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"tabs-desc": "ٹیب آلی ترتیب بݨاوݨ کیتے <code>&lt;tabs&gt;</code> تے <code>&lt;tab&gt;</code> ٹیگز شامل کریندے",
 	"tabs-tab-label": "ٹیب $1",
 	"tabs-toggle-open": "شامل مواد ݙکھاؤ",
-	"tabs-toggle-close": "شامل مواد لکاؤ"
+	"tabs-toggle-close": "شامل مواد لکاؤ",
+	"tabs-dropdown-label": "ڈراپ ڈاؤن ݙکھاؤ"
 }
